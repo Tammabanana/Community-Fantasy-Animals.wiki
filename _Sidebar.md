@@ -1,4 +1,5 @@
 ## Modding/coding help - resources : 
+* [Using Github](https://github.com/kaptain-kavern/YaWH40Km/wiki#using-github) - _very brief Github's explanation_
 * [RimWorld XML Database](https://github.com/RimWorldMod/RimworldModdingFiles) - _(xml files explained)_
 * [RimWorld XML Auto-Documentation](https://ludeon.com/forums/index.php?topic=21440.0) - _list of all Core uses of RimWorld's XML code_
 * [Modding 101](https://github.com/RimWorldMod/RimworldModdingFiles/wiki)
